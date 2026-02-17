@@ -1,0 +1,15 @@
+git --global --list
+
+git init
+
+git remote add origin https:.....
+
+git pull origin main
+
+git add .
+
+git commit -m "any msg"
+
+git branch -M main
+
+git push -u origin main
